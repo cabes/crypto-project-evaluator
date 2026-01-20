@@ -1,0 +1,74 @@
+{
+  "projects": [
+  {
+    "name": "Uniswap",
+    "coingecko_id": "uniswap",
+    "defillama_slug": "uniswap",
+    "expected_outcome": "success",
+    "notes": "Leading DEX, strong fundamentals"
+  },
+  {
+    "name": "Aave",
+    "coingecko_id": "aave",
+    "defillama_slug": "aave",
+    "expected_outcome": "success",
+    "notes": "Top lending protocol"
+  },
+  {
+    "name": "Chainlink",
+    "coingecko_id": "chainlink",
+    "defillama_slug": null,
+    "expected_outcome": "success",
+    "notes": "Oracle network leader"
+  },
+  {
+    "name": "Lido",
+    "coingecko_id": "lido-dao",
+    "defillama_slug": "lido",
+    "expected_outcome": "success",
+    "notes": "Largest liquid staking protocol"
+  },
+  {
+    "name": "Maker",
+    "coingecko_id": "maker",
+    "defillama_slug": "makerdao",
+    "expected_outcome": "success",
+    "notes": "Decentralized stablecoin pioneer"
+  },
+  {
+    "name": "Terra Classic",
+    "coingecko_id": "terra-luna",
+    "defillama_slug": null,
+    "expected_outcome": "failure",
+    "notes": "Collapsed in May 2022"
+  },
+  {
+    "name": "FTX Token",
+    "coingecko_id": "ftx-token",
+    "defillama_slug": null,
+    "expected_outcome": "failure",
+    "notes": "Exchange collapsed in Nov 2022"
+  },
+  {
+    "name": "Celsius",
+    "coingecko_id": "celsius-degree-token",
+    "defillama_slug": null,
+    "expected_outcome": "failure",
+    "notes": "Bankrupt in 2022"
+  },
+  {
+    "name": "Voyager",
+    "coingecko_id": "ethos",
+    "defillama_slug": null,
+    "expected_outcome": "failure",
+    "notes": "Bankrupt in 2022"
+  },
+  {
+    "name": "BitConnect",
+    "coingecko_id": null,
+    "defillama_slug": null,
+    "expected_outcome": "failure",
+    "notes": "Ponzi scheme, shut down 2018 (may not have CoinGecko data)"
+  }
+]
+}

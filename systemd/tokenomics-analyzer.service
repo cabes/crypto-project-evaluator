@@ -1,0 +1,16 @@
+[Unit]
+Description=Tokenomics Analyzer Service
+After=network.target
+
+[Service]
+Type=oneshot
+User=%USER%
+Group=%USER%
+WorkingDirectory=%INSTALL_PATH%
+Environment="PATH=%INSTALL_PATH%/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=%INSTALL_PATH%/venv/bin/python3 end_to_end_workflow.py --config daily_analysis.json --output daily_results/
+StandardOutput=append:/var/log/tokenomics-analyzer.log
+StandardError=append:/var/log/tokenomics-analyzer.log
+
+[Install]
+WantedBy=multi-user.target

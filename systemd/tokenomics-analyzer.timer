@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Tokenomics Analyzer Daily
+Requires=tokenomics-analyzer.service
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target
