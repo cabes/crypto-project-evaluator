@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  tokenomics-analyzer:
+    build: .
+    image: tokenomics-analyzer:1.0.0
+    container_name: tokenomics-analyzer
+    volumes:
+      # 挂载输出目录，便于获取生成的报告和图表
+      - ./output:/app/output
+      # 挂载自定义项目数据（可选）
+      - ./data:/app/data:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MPLBACKEND=Agg
+    # 默认运行单项目分析
+    command: python tokenomics_analyzer.py
+    
+  # 批量分析服务（可选）
+  tokenomics-batch:
+    build: .
+    image: tokenomics-analyzer:1.0.0
+    container_name: tokenomics-batch
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+      - MPLBACKEND=Agg
+    # 批量分析模式
+    command: python batch_analyzer.py /app/data/projects.json
+    profiles:
+      - batch
